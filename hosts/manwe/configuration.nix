@@ -11,6 +11,8 @@
       ../common/users.nix
       # Nix settings
       ../common/nix.nix
+      # herdr-core
+      ../common/herdr.nix
       # Bismuth
       ./bismuth.nix
       # Remote builder and binary cache for the other hosts

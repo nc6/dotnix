@@ -6,6 +6,8 @@
       ./cachix.nix
       ./fonts.nix
       ./greeter.nix
+      # Herdr app and herdr-core
+      ./herdr-desktop.nix
       ./keyring.nix
       ./nix.nix
       ./packages.nix
