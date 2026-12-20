@@ -8,6 +8,7 @@
     (import ../../modules/jujutsu)
     (import ../../modules/haskell.nix)
     (import ../../modules/helix.nix)
+    (import ../../modules/herdr.nix)
     (import ../../modules/nushell)
     (import ../../modules/starship.nix)
     (import ../../modules/zed-editor.nix)
