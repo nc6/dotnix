@@ -20,7 +20,7 @@
 
     gc.automatic = true;
     gc.dates = "weekly";
-    gc.options = "--delete-older-then 30d";
+    gc.options = "--delete-older-than 30d";
 
   };
 
