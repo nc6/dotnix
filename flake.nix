@@ -2,8 +2,11 @@
   description = "home-manager configuration";
 
   inputs = {
-    bismuth.url = "git+ssh://git@github.com/nc6/bismuth.git";
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    bismuth = {
+      url = "git+ssh://git@github.com/nc6/bismuth.git";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     deploy-rs.url = "github:serokell/deploy-rs";
     disko = {
       url = "github:nix-community/disko";
