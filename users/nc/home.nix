@@ -4,6 +4,7 @@
   imports = [
     (import ./headless.nix)
     (import ../../modules/1password.nix)
+    (import ../../modules/bismuth.nix)
     (import ../../modules/hyprland)
     (import ../../modules/opencode)
     (import ../../modules/i3status-rs.nix)
@@ -37,7 +38,7 @@
     # gemini-cli
     # mistral-vibe
 
-    # Develpoment tools
+    # Development tools
     zeal
 
     # Graphics

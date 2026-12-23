@@ -41,7 +41,7 @@
       home-manager.useGlobalPkgs = true;
       home-manager.useUserPackages = true;
       home-manager.users.nc = import ./users/nc/home.nix;
-      home-manager.extraSpecialArgs = { voxtype = inputs.voxtype; };
+      home-manager.extraSpecialArgs = { inherit inputs; };
       home-manager.sharedModules = [ inputs.voxtype.homeManagerModules.default ];
     }
   ] ++ extraModules;

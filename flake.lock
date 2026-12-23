@@ -8,11 +8,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796594316,
-        "narHash": "sha256-1d/SB7hx5Odz+WzifLt/cy/Ww22pUsPENj/SHJsBTtc=",
+        "lastModified": 1797886887,
+        "narHash": "sha256-hxPMp6H+xxkY4rmDziLXUlfuVMaZrnYOLiZe3VKbDAk=",
         "ref": "refs/heads/master",
-        "rev": "32407646b50beb9ce6c44ad6598bd8a0916edd17",
-        "revCount": 727,
+        "rev": "a716abffb7985ceba1fc31ec732c4444c69a556a",
+        "revCount": 760,
         "type": "git",
         "url": "ssh://git@github.com/nc6/bismuth.git"
       },

@@ -1,8 +1,8 @@
-{ voxtype, pkgs, ... }:
+{ inputs, pkgs, ... }:
 {
   programs.voxtype = {
     enable = true;
-    package = voxtype.packages.${pkgs.stdenv.hostPlatform.system}.vulkan;
+    package = inputs.voxtype.packages.${pkgs.stdenv.hostPlatform.system}.vulkan;
     model.name = "base.en";
     service.enable = true;
     settings = {
